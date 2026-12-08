@@ -15,3 +15,12 @@
 Well, now it's time to do the same thing with JSONT (JSON with Trailing commas):
 
 Introducing https://json-t.org/ (yes, the domain for jsont.org was already taken).
+
+## Development
+
+```sh
+pnpm install
+pnpm serve
+```
+
+`pnpm serve` also serves the Lume CMS at `/admin`. Lume 4 replaced the `lume cms` command with the `@lumeland/plugin-cms` plugin in `_config.ts`.
