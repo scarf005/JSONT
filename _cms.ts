@@ -1,5 +1,5 @@
-import lumeCMS from "lume/cms/mod.ts"
+import createCms from "@lumeland/cms"
 
-const cms = lumeCMS()
+const cms = createCms()
 
 export default cms

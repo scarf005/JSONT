@@ -1,0 +1,26 @@
+{
+  "name": "jsont",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "lume build",
+    "serve": "lume build -s",
+    "fmt": "dprint fmt",
+    "fmt:check": "dprint check"
+  },
+  "packageManager": "pnpm@10.33.0",
+  "dependencies": {
+    "@lumeland/cms": "^1.0.3",
+    "@lumeland/core": "^1.1.0",
+    "@lumeland/lume": "^4.0.3",
+    "@lumeland/plugin-cms": "^1.0.1",
+    "@lumeland/plugin-jsx": "^1.0.0",
+    "@lumeland/plugin-relative-urls": "^1.0.0",
+    "@lumeland/ssx": "^0.1.16",
+    "shiki": "^4.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
