@@ -3,6 +3,6 @@
     "trailingCommas": "always",
     "jsonTrailingCommaFiles": ["**/*.jsont"],
   },
-  "excludes": ["**/*-lock.json"],
+  "excludes": ["**/*-lock.json", "**/package.json"],
   "plugins": ["https://plugins.dprint.dev/json-0.20.0.wasm"],
 }

@@ -1,9 +1,11 @@
-import lume from "lume/mod.ts"
+import lume from "@lumeland/lume"
 
-import jsx from "lume/plugins/jsx.ts"
-import relative_urls from "lume/plugins/relative_urls.ts"
+import jsx from "@lumeland/plugin-jsx"
+import relative_urls from "@lumeland/plugin-relative-urls"
+import lumeCms from "@lumeland/plugin-cms"
 
-import shiki from "https://deno.land/x/lume_shiki/mod.ts"
+import cms from "./_cms.ts"
+import { shiki } from "./_shiki.ts"
 
 const site = lume()
 
@@ -15,18 +17,7 @@ site
 site
   .use(jsx())
   .use(relative_urls())
-
-const theme = "material-theme-lighter"
-
-site
-  .use(
-    shiki({
-      highlighter: {
-        langs: ["jsonc"],
-        themes: [theme],
-      },
-      theme,
-    }),
-  )
+  .use(lumeCms({ cms }))
+  .use(shiki({ langs: ["jsonc"], theme: "material-theme-lighter" }))
 
 export default site

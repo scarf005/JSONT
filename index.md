@@ -10,7 +10,6 @@ JSONT follows all the syntax rules of JSON and JSONC, with the addition of trail
 
 ### Trailing commas in Arrays
 
-<!-- deno-fmt-ignore -->
 ```jsonc
 {
   // Trailing comma after the last item in an array is allowed
@@ -24,7 +23,6 @@ JSONT follows all the syntax rules of JSON and JSONC, with the addition of trail
 
 ### Trailing commas in Objects
 
-<!-- deno-fmt-ignore -->
 ```jsonc
 {
   "object": {
